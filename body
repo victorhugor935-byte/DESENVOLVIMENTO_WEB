@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Pesquisa acadêmica perfil discente e satisfação com ações do IF Baiano" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Pesquisa Acadêmica | IF Baiano</title>
+    </head>
+    <body>
+        <header>
+            <p>IF Baiano Pesquisa Acadêmica</p>
+            <h1>Pesquisa Acadêmica e Perfil Discente</h1>
+            <p>Consulta pública para conhecer o perfil sociocultural e avaliar as ações promovidas no <em>campus</em></p>
+        </header>
+        <main>
+            <section>
+                <h2>Antes de começar</h2>
+                <p>Preencha os campos solicitados com atenção. Os campos marcados com <strong>*</strong> são obrigatórios</p>
+                <p>Projeto didático: este formulário demonstra os recursos nativos do HTML5. Os dados não são armazenados enquanto não houver um servidor configurado.</p>
+            </section>
+        </main>
+    </body>
+<
